@@ -1,0 +1,26 @@
+/* src/index.css */
+@import "tailwindcss";
+
+/* Tailwind v4 Konfiguration direkt im CSS */
+@theme {
+  --color-primary-dark: #2B2D42;  /* Nachtblau/Grau */
+  --color-accent-wine: #E94B67;   /* Weinrot */
+  --color-text-moon: #FDF5E6;     /* Creme/Mondlicht */
+  --color-bg-alt: #1a1c29;         /* Ein etwas dunklerer Ton für Card-Hintergründe */
+
+  /* Schriftarten definieren (beispielhaft) */
+  --font-display: "Sawarabi Gothic", sans-serif;
+  --font-body: "Inter", sans-serif;
+}
+
+/* Basis-Styling für den 'Cozy'-Effekt */
+@layer base {
+  body {
+    @apply bg-primary-dark text-text-moon font-body;
+    background-image: radial-gradient(circle at center, #353852 0%, #2B2D42 100%); /* Sanfter Verlauf */
+  }
+
+  h1, h2, h3 {
+    @apply font-display font-medium tracking-tight text-text-moon;
+  }
+}
